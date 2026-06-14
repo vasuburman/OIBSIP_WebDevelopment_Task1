@@ -66,5 +66,5 @@ All three files are linked externally as separate files.
 ---
 
 ## Author
-**Your Full Name**
+**Vasu Burman**
 Oasis Infobyte — Web Development Internship
